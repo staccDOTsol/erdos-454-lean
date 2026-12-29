@@ -26,6 +26,12 @@ Theorems:
 3. `exists_supporting_hull_vertex`: For any superlinear `a : Nat -> Nat` and any `M >= 2`, there exists `n >= M` with `2 * a n < a (n + i) + a (n - i)` for all `0 < i < n` and `2 * a n + 2 <= a (2 * n - 1) + a 1`.
 4. `erdos454_limsup_ge_two`: Combines (2) and (3) to prove that for any superlinear sequence `a : Nat -> Nat` that is odd from index 2 onward, there are arbitrarily large `n` such that `2 * a n + 2 <= a (n + i) + a (n - i)` for all `0 < i < n`.
 
+## Empirical C++ Sweep (Auxiliary)
+
+A standalone C++ sieve (`LIMIT = 2,000,000`, `max_n = 74,466`) finds:
+- Record: `n = 63536` (`p_n = 794249`), `f(n) - 2 * p_n = +68`
+- Counts: `38,695` indices with `f(n) - 2 * p_n >= 0`, `35,839` indices with `f(n) - 2 * p_n >= 2`.
+
 ## Verify Locally
 
 ```sh
