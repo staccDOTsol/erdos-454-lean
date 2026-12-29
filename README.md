@@ -1,3 +1,5 @@
+> **Support independent research (one-time or monthly):** [Sponsor on GitHub Sponsors](https://github.com/sponsors/staccDOTsol)
+
 # erdos-454-lean
 
 Zero-import Lean 4.37.1 formalization of the convex-hull lower bound for Erdos Problem #454 (Pomerance 1979).
